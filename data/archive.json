@@ -1,8 +1,37 @@
 {
-  "generated_at": "2026-12-02T20:13:35.014693+00:00",
+  "generated_at": "2026-12-02T20:29:35.123916+00:00",
   "source_root": "/opt/data/outputs",
-  "session_count": 132,
+  "session_count": 133,
   "sessions": [
+    {
+      "id": "2026-12-02/soxx-fundamental-analysis",
+      "date": "2026-12-02",
+      "title": "soxx-fundamental-analysis",
+      "summary": "",
+      "updated_at": "2026-12-02T20:29:27.314774",
+      "file_count": 1,
+      "export_count": 0,
+      "csv_count": 0,
+      "image_count": 0,
+      "path": "/opt/data/outputs/2026-12-02/soxx-fundamental-analysis",
+      "status": "completed",
+      "standard_previews": {},
+      "files": {
+        "export": [],
+        "csv": [],
+        "image": [],
+        "other": [
+          {
+            "name": "build_report.py",
+            "rel_path": "build_report.py",
+            "size": 28027,
+            "updated_at": "2026-12-02T20:29:27.314774",
+            "previewable": false,
+            "public_href": null
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-02/gev-multi-analyst-roi-analysis",
       "date": "2026-12-02",
