@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:13:34.149009+00:00",
+  "generated_at": "2026-12-02T16:29:34.139412+00:00",
   "source_root": "/opt/data/outputs",
   "session_count": 132,
   "sessions": [
@@ -8,9 +8,9 @@
       "date": "2026-12-02",
       "title": "gev-multi-analyst-roi-analysis",
       "summary": "**Session:** gev-multi-analyst-roi-analysis **Date:** 2026-12-02 **Source:** Discord (Andromeda / #loki) - Extracted and analyzed all three analyst reports (Morgan Stanley, Morningstar, Argus Research) - Retrieved current GEV stock price ($776.26, Nov 30 close) from Yahoo Finance",
-      "updated_at": "2026-12-02T16:10:15.387836",
-      "file_count": 10,
-      "export_count": 1,
+      "updated_at": "2026-12-02T16:20:25.917849",
+      "file_count": 12,
+      "export_count": 2,
       "csv_count": 0,
       "image_count": 3,
       "path": "/opt/data/outputs/2026-12-02/gev-multi-analyst-roi-analysis",
@@ -24,6 +24,14 @@
       },
       "files": {
         "export": [
+          {
+            "name": "GEV_Detailed_Financial_Analysis.pdf",
+            "rel_path": "artifacts/exports/GEV_Detailed_Financial_Analysis.pdf",
+            "size": 25290,
+            "updated_at": "2026-12-02T16:20:25.917849",
+            "previewable": false,
+            "public_href": null
+          },
           {
             "name": "GEV_Multi_Analyst_ROI_Analysis.pdf",
             "rel_path": "artifacts/exports/GEV_Multi_Analyst_ROI_Analysis.pdf",
@@ -61,6 +69,14 @@
           }
         ],
         "other": [
+          {
+            "name": "build_detailed_report.py",
+            "rel_path": "build_detailed_report.py",
+            "size": 28979,
+            "updated_at": "2026-12-02T16:20:13.975039",
+            "previewable": false,
+            "public_href": null
+          },
           {
             "name": "build_report.py",
             "rel_path": "build_report.py",
