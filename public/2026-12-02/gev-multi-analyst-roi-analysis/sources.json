@@ -1,0 +1,77 @@
+{
+  "sources": [
+    {
+      "firm": "Morgan Stanley",
+      "analyst": "David Arcaro, CFA",
+      "date": "2026-11-12",
+      "rating": "Overweight",
+      "price_target": 1350.00,
+      "report_title": "Bullish Read Through from ENR Guidance Update",
+      "file": "/opt/data/cache/documents/doc_a4ebbd468a7f_PDF_document.pdf",
+      "key_metrics": {
+        "wacc": "7.5%",
+        "risk_free_rate": "4.25%",
+        "equity_risk_premium": "4.60%",
+        "beta": 0.71,
+        "terminal_growth": "2%",
+        "revenue_cagr_2035": "9.6%",
+        "ebitda_2030": "23.9B",
+        "ebitda_margin_2030": "27.9%",
+        "fcf_2026": "12.5B",
+        "fcf_2030": "17B"
+      }
+    },
+    {
+      "firm": "Morningstar",
+      "analyst": "Joshua Aguilar, Director",
+      "date": "2026-11-06",
+      "rating": "4 Stars (Undervalued)",
+      "fair_value": 1080.00,
+      "star_prices": {"5_star": 540.00, "1_star": 1890.00},
+      "report_title": "GE Vernova Inc Equity Analyst Report",
+      "file": "/opt/data/cache/documents/doc_6ebfd1cdab47_Morningstar.pdf",
+      "key_metrics": {
+        "wacc": "9.0%",
+        "cost_of_equity": "9.6%",
+        "stage_ii_ebi_growth": "11.0%",
+        "perpetuity_year": 15,
+        "moat": "Narrow",
+        "uncertainty": "Very High",
+        "capital_allocation": "Exemplary",
+        "dcf_equity_value": "274B",
+        "shares": "274M"
+      }
+    },
+    {
+      "firm": "Argus Research",
+      "analyst": "John Eade",
+      "date": "2026-11-03",
+      "rating": "BUY",
+      "price_target": 1100.00,
+      "report_title": "GE Vernova Inc Argus Analyst Report",
+      "file": "/opt/data/cache/documents/doc_2f5c71778fe4_Argus_Analyst_.pdf",
+      "key_metrics": {
+        "eps_2026": 32.00,
+        "eps_2027": 26.00,
+        "eps_growth_5yr": "12%",
+        "financial_strength": "Medium-High",
+        "dividend_2026": "2.00",
+        "dividend_2027": "3.00",
+        "buyback_auth": "20B"
+      }
+    },
+    {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/GEV/",
+      "date_retrieved": "2026-12-01",
+      "price": 776.26,
+      "avg_analyst_target": 1148.46,
+      "pe_ttm": 20.38,
+      "eps_ttm": 38.09,
+      "beta_5y": 1.06,
+      "market_cap": "205.458B",
+      "week_52_range": "574.80 - 1,195.94"
+    }
+  ],
+  "_note": "All analyst reports sourced from user-provided PDFs in /opt/data/cache/documents/"
+}
