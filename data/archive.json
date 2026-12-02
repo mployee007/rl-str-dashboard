@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T20:29:35.123916+00:00",
+  "generated_at": "2026-12-02T20:45:35.090771+00:00",
   "source_root": "/opt/data/outputs",
   "session_count": 133,
   "sessions": [
@@ -8,24 +8,33 @@
       "date": "2026-12-02",
       "title": "soxx-fundamental-analysis",
       "summary": "",
-      "updated_at": "2026-12-02T20:29:27.314774",
-      "file_count": 1,
-      "export_count": 0,
+      "updated_at": "2026-12-02T20:30:35.774961",
+      "file_count": 2,
+      "export_count": 1,
       "csv_count": 0,
       "image_count": 0,
       "path": "/opt/data/outputs/2026-12-02/soxx-fundamental-analysis",
       "status": "completed",
       "standard_previews": {},
       "files": {
-        "export": [],
+        "export": [
+          {
+            "name": "SOXX_Fundamental_Analysis.pdf",
+            "rel_path": "artifacts/exports/SOXX_Fundamental_Analysis.pdf",
+            "size": 16929,
+            "updated_at": "2026-12-02T20:30:35.774961",
+            "previewable": false,
+            "public_href": null
+          }
+        ],
         "csv": [],
         "image": [],
         "other": [
           {
             "name": "build_report.py",
             "rel_path": "build_report.py",
-            "size": 28027,
-            "updated_at": "2026-12-02T20:29:27.314774",
+            "size": 27272,
+            "updated_at": "2026-12-02T20:30:29.942946",
             "previewable": false,
             "public_href": null
           }
