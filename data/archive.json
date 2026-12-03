@@ -1,8 +1,37 @@
 {
-  "generated_at": "2026-12-03T11:57:38.333587+00:00",
+  "generated_at": "2026-12-03T12:13:38.521004+00:00",
   "source_root": "/opt/data/outputs",
-  "session_count": 133,
+  "session_count": 134,
   "sessions": [
+    {
+      "id": "2026-12-03/twitter-daily",
+      "date": "2026-12-03",
+      "title": "twitter-daily",
+      "summary": "",
+      "updated_at": "2026-12-03T12:00:49.707660",
+      "file_count": 1,
+      "export_count": 0,
+      "csv_count": 0,
+      "image_count": 0,
+      "path": "/opt/data/outputs/2026-12-03/twitter-daily",
+      "status": "completed",
+      "standard_previews": {},
+      "files": {
+        "export": [],
+        "csv": [],
+        "image": [],
+        "other": [
+          {
+            "name": "posts-2026-12-03.md",
+            "rel_path": "posts-2026-12-03.md",
+            "size": 1540,
+            "updated_at": "2026-12-03T12:00:49.707660",
+            "previewable": true,
+            "public_href": "public/2026-12-03/twitter-daily/posts-2026-12-03.md"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-02/soxx-fundamental-analysis",
       "date": "2026-12-02",
