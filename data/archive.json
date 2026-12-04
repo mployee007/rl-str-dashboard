@@ -1,8 +1,37 @@
 {
-  "generated_at": "2026-12-04T11:57:43.342338+00:00",
+  "generated_at": "2026-12-04T12:13:43.399223+00:00",
   "source_root": "/opt/data/outputs",
-  "session_count": 134,
+  "session_count": 135,
   "sessions": [
+    {
+      "id": "2026-12-04/twitter-daily",
+      "date": "2026-12-04",
+      "title": "twitter-daily",
+      "summary": "",
+      "updated_at": "2026-12-04T12:00:52.834427",
+      "file_count": 1,
+      "export_count": 0,
+      "csv_count": 0,
+      "image_count": 0,
+      "path": "/opt/data/outputs/2026-12-04/twitter-daily",
+      "status": "completed",
+      "standard_previews": {},
+      "files": {
+        "export": [],
+        "csv": [],
+        "image": [],
+        "other": [
+          {
+            "name": "posts-2026-12-04.md",
+            "rel_path": "posts-2026-12-04.md",
+            "size": 1697,
+            "updated_at": "2026-12-04T12:00:52.834427",
+            "previewable": true,
+            "public_href": "public/2026-12-04/twitter-daily/posts-2026-12-04.md"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-03/twitter-daily",
       "date": "2026-12-03",
