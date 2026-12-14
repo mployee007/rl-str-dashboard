@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:30:40.976831+00:00",
+  "generated_at": "2026-12-14T16:46:40.836937+00:00",
   "source_root": "/opt/data/outputs",
   "session_count": 146,
   "sessions": [
@@ -8,19 +8,54 @@
       "date": "2026-12-14",
       "title": "nvidia-ex-asia-earnings",
       "summary": "",
-      "updated_at": "2026-12-14T16:25:57.727995",
-      "file_count": 0,
-      "export_count": 0,
-      "csv_count": 0,
+      "updated_at": "2026-12-14T16:45:58.091141",
+      "file_count": 4,
+      "export_count": 1,
+      "csv_count": 2,
       "image_count": 0,
       "path": "/opt/data/outputs/2026-12-14/nvidia-ex-asia-earnings",
       "status": "completed",
       "standard_previews": {},
       "files": {
-        "export": [],
-        "csv": [],
+        "export": [
+          {
+            "name": "nvidia-ex-asia-earnings-q4fy25-q3fy27.pdf",
+            "rel_path": "artifacts/exports/nvidia-ex-asia-earnings-q4fy25-q3fy27.pdf",
+            "size": 25308,
+            "updated_at": "2026-12-14T16:45:58.091141",
+            "previewable": false,
+            "public_href": null
+          }
+        ],
+        "csv": [
+          {
+            "name": "financial_data.json",
+            "rel_path": "artifacts/csv/financial_data.json",
+            "size": 1852,
+            "updated_at": "2026-12-14T16:41:56.545511",
+            "previewable": true,
+            "public_href": "public/2026-12-14/nvidia-ex-asia-earnings/artifacts/csv/financial_data.json"
+          },
+          {
+            "name": "recalculated_earnings.json",
+            "rel_path": "artifacts/csv/recalculated_earnings.json",
+            "size": 4935,
+            "updated_at": "2026-12-14T16:42:50.013431",
+            "previewable": true,
+            "public_href": "public/2026-12-14/nvidia-ex-asia-earnings/artifacts/csv/recalculated_earnings.json"
+          }
+        ],
         "image": [],
-        "other": []
+        "other": [
+          {
+            "name": "generate_pdf.py",
+            "rel_path": "generate_pdf.py",
+            "size": 17049,
+            "updated_at": "2026-12-14T16:45:56.671143",
+            "previewable": false,
+            "public_href": null
+          }
+        ]
       }
     },
     {
