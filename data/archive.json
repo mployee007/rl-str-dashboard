@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-14T16:14:40.876277+00:00",
+  "generated_at": "2026-12-14T16:30:40.976831+00:00",
   "source_root": "/opt/data/outputs",
-  "session_count": 145,
+  "session_count": 146,
   "sessions": [
+    {
+      "id": "2026-12-14/nvidia-ex-asia-earnings",
+      "date": "2026-12-14",
+      "title": "nvidia-ex-asia-earnings",
+      "summary": "",
+      "updated_at": "2026-12-14T16:25:57.727995",
+      "file_count": 0,
+      "export_count": 0,
+      "csv_count": 0,
+      "image_count": 0,
+      "path": "/opt/data/outputs/2026-12-14/nvidia-ex-asia-earnings",
+      "status": "completed",
+      "standard_previews": {},
+      "files": {
+        "export": [],
+        "csv": [],
+        "image": [],
+        "other": []
+      }
+    },
     {
       "id": "2026-12-14/twitter-daily",
       "date": "2026-12-14",
