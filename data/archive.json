@@ -1,8 +1,37 @@
 {
-  "generated_at": "2026-12-15T11:58:45.520150+00:00",
+  "generated_at": "2026-12-15T12:14:45.711864+00:00",
   "source_root": "/opt/data/outputs",
-  "session_count": 146,
+  "session_count": 147,
   "sessions": [
+    {
+      "id": "2026-12-15/twitter-daily",
+      "date": "2026-12-15",
+      "title": "twitter-daily",
+      "summary": "",
+      "updated_at": "2026-12-15T12:00:57.362150",
+      "file_count": 1,
+      "export_count": 0,
+      "csv_count": 0,
+      "image_count": 0,
+      "path": "/opt/data/outputs/2026-12-15/twitter-daily",
+      "status": "completed",
+      "standard_previews": {},
+      "files": {
+        "export": [],
+        "csv": [],
+        "image": [],
+        "other": [
+          {
+            "name": "posts-2026-12-15.md",
+            "rel_path": "posts-2026-12-15.md",
+            "size": 1675,
+            "updated_at": "2026-12-15T12:00:57.362150",
+            "previewable": true,
+            "public_href": "public/2026-12-15/twitter-daily/posts-2026-12-15.md"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-14/nvidia-ex-asia-earnings",
       "date": "2026-12-14",
