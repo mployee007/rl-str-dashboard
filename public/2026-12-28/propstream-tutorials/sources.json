@@ -1,168 +1,84 @@
 {
-  "research_date": "2026-12-28",
-  "topic": "PropStream tutorials",
-  "sources": [
-    {
-      "title": "Getting Started with the PropStream 7-Day Free Trial (9-step guide)",
-      "url": "https://www.propstream.com/7-day-free-trial-getting-started",
-      "type": "official",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "PropStream Academy (free courses)",
-      "url": "https://www.propstream.com/propstream-academy",
-      "type": "official",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "PropStream Academy course portal (Docebo LMS)",
-      "url": "https://theacademy.propstream.com/learn",
-      "type": "official",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "PropStream Video Library (~50 how-to videos)",
-      "url": "https://www.propstream.com/resource-videos",
-      "type": "official",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "PropStream YouTube channel",
-      "url": "https://www.youtube.com/c/PropStream",
-      "type": "official",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "Your Ultimate Guide to Getting Started with PropStream (50:32)",
-      "url": "https://youtube.com/watch?v=mocTpaOqBrg",
-      "type": "official_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "Quick PropStream Tutorial | Getting Started in 2025 (8:19)",
-      "url": "https://youtube.com/watch?v=DKldzA3HA2A",
-      "type": "official_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "How to Wholesale Real Estate with PropStream | A Step-by-Step Guide (28:20)",
-      "url": "https://youtube.com/watch?v=1giTTAxMyIM",
-      "type": "official_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "Webinars / Events",
-      "url": "https://www.propstream.com/webinars-training",
-      "type": "official",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "PropStream Help / Resources",
-      "url": "https://www.propstream.com/help",
-      "type": "official",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "What Is PropStream?",
-      "url": "https://www.propstream.com/news/what-is-propstream",
-      "type": "official",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "PropStream Review 2026: Is It Worth It? Pricing, Pros & Cons",
-      "url": "https://www.realestateskills.com/blog/propstream",
-      "type": "third_party_review",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "Best Propstream Tutorial - How Do You Use Propstream? (Austin Rutherford, 81K views)",
-      "url": "https://youtube.com/watch?v=4ewGyd3FIRY",
-      "type": "third_party_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "How To Use Propstream Tutorial Beginner To Expert (Jacob Blank, 18K views)",
-      "url": "https://youtube.com/watch?v=q2lL_SAJOSk",
-      "type": "third_party_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "#1 Propstream Tutorial for Wholesaling Real Estate in 2026 (Jacob Blank)",
-      "url": "https://youtube.com/watch?v=ABgXZTUI65Y",
-      "type": "third_party_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "Propstream Tutorial | Virtually Wholesale Step-by-Step (Legacy Investing Show)",
-      "url": "https://youtube.com/watch?v=OkUa9bdiGw4",
-      "type": "third_party_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "How to Use Propstream To Get More Listings (Unplugged Agent)",
-      "url": "https://youtube.com/watch?v=GKnKtC1r9Ts",
-      "type": "third_party_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "The Best Propstream Tutorial! Newbie to Pro (David Pere)",
-      "url": "https://youtube.com/watch?v=_NDFWytAqaw",
-      "type": "third_party_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "The Only Propstream Tutorial You'll Ever Need (Invest with Ced)",
-      "url": "https://youtube.com/watch?v=Ff2GawsuS1s",
-      "type": "third_party_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "The ULTIMATE PropStream Tutorial for Beginner Wholesalers (Biz Matthew)",
-      "url": "https://youtube.com/watch?v=82hnTjqoi-Q",
-      "type": "third_party_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "Wholesale Real Estate - Propstream Tutorial For Beginners (David Gamble)",
-      "url": "https://youtube.com/watch?v=5MjJRGZJwWQ",
-      "type": "third_party_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "Best PropStream Tutorial - Find Motivated Sellers Fast (Kash-Wayne Campbell)",
-      "url": "https://youtube.com/watch?v=Gp3oChsrU30",
-      "type": "third_party_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "How to Find Distressed Properties on PropStream 2026 (TUTOR BASE)",
-      "url": "https://youtube.com/watch?v=XCUIoGqJ3b0",
-      "type": "third_party_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "PropStream Tutorial for Beginners (2026) - Wholesaling (Mindly Nova)",
-      "url": "https://youtube.com/watch?v=Vpvm17aa4OI",
-      "type": "third_party_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "How to Use PropStream Filters 2026 (TUTOR BASE)",
-      "url": "https://youtube.com/watch?v=T97OOLno9fU",
-      "type": "third_party_video",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "r/RealEstateTechnology - PropStream: is it worth it?",
-      "url": "https://www.reddit.com/r/RealEstateTechnology/comments/140v4bh/propstream_is_it_worth_it/",
-      "type": "community",
-      "accessed": "2026-12-28"
-    },
-    {
-      "title": "BBB - PropStream complaints",
-      "url": "https://www.bbb.org/us/ca/lake-forest/profile/real-estate/propstream-1126-1000081302/complaints",
-      "type": "complaints",
-      "accessed": "2026-12-28"
-    }
-  ]
+  "topic": "Tutorials for using PropStream",
+  "date": "2026-12-28",
+  "profile": "researcher",
+  "tiers": {
+    "official": [
+      {"title": "PropStream Academy (marketing page)", "url": "https://www.propstream.com/propstream-academy", "note": "Free course catalog; source of the course list", "retrieved": "partial (browser render)"},
+      {"title": "PropStream Academy platform (Docebo LMS)", "url": "https://theacademy.propstream.com/learn", "note": "Course portal; lesson contents not extractable (JS SPA + login)", "retrieved": "shell only"},
+      {"title": "Your Ultimate Guide to Getting Started with PropStream (course #88)", "url": "https://theacademy.propstream.com/learn/courses/88/your-ultimate-guide-to-getting-started-with-propstream-tutorial-for-beginners", "note": "Flagship beginner tutorial course", "retrieved": "URL confirmed"},
+      {"title": "Help Video Library / Video Library (~55 videos)", "url": "https://www.propstream.com/resource-videos", "note": "Filterable grid of button-level how-tos; /propstream-help-video-library redirects here", "retrieved": "yes"},
+      {"title": "Getting Started - 7 Day Free Trial (9-step onboarding)", "url": "https://www.propstream.com/7-day-free-trial-getting-started", "note": "Official onboarding walkthrough", "retrieved": "yes (text via r.jina.ai)"},
+      {"title": "Webinars / Training", "url": "https://www.propstream.com/webinars-training", "note": "Live Onboarding, Daily Webinars, Lunch & Listings + replays", "retrieved": "yes"},
+      {"title": "Live Onboarding", "url": "https://www.propstream.com/onboarding-webinars", "note": "Step-by-step training system; session times", "retrieved": "yes"},
+      {"title": "Daily Webinars", "url": "https://www.propstream.com/daily-webinars", "note": "Mon-Thu 11AM PT themed sessions", "retrieved": "yes"},
+      {"title": "Lunch & Listings", "url": "https://www.propstream.com/lunch-and-listings", "note": "Wed 12PM PT, for agents", "retrieved": "yes"},
+      {"title": "Skip Tracing video", "url": "https://www.propstream.com/how-to-skiptrace-a-list", "note": "Official skip-trace walkthrough referenced by onboarding Step 5", "retrieved": "URL confirmed"},
+      {"title": "FAQ", "url": "https://www.propstream.com/faq", "note": "8 categories incl. getting started, pricing, data, features", "retrieved": "yes"},
+      {"title": "Help hub", "url": "https://www.propstream.com/help", "note": "Entry points to all support/training", "retrieved": "yes"},
+      {"title": "Lead List Definitions (21 lead types)", "url": "https://www.propstream.com/propstream-lead-list-definitions", "note": "Definitions of every PropStream lead list", "retrieved": "yes"},
+      {"title": "Glossary of Real Estate Terms", "url": "https://www.propstream.com/real-estate-glossary-of-terms", "note": "Alphabetical glossary with PropStream-specific entries", "retrieved": "yes"},
+      {"title": "Pricing", "url": "https://www.propstream.com/pricing", "note": "Official pricing (not fully extracted; third-party figures used)", "retrieved": "no"},
+      {"title": "PropStream YouTube channel", "url": "https://www.youtube.com/c/PropStream", "note": "Official tutorial videos; channel loads via JS", "retrieved": "via search"},
+      {"title": "PropStream Pros (podcast)", "url": "https://www.propstream.com/propstream-pros", "note": "Podcast/community", "retrieved": "reference only"}
+    ],
+    "third_party_video": [
+      {"title": "Best Propstream Tutorial - How Do You Use Propstream?", "channel": "Austin Rutherford", "length": "9:13", "views": "~81K", "url": "https://www.youtube.com/watch?v=4ewGyd3FIRY"},
+      {"title": "The Only Propstream Tutorial You'll Ever Need", "channel": "Invest with Ced", "length": "30:38", "url": "https://www.youtube.com/watch?v=Ff2GawsuS1s"},
+      {"title": "How to Wholesale Real Estate with PropStream | A Step-by-Step Guide", "channel": "PropStream (official)", "length": "~28 min", "views": "~25-26K", "url": "https://www.youtube.com/watch?v=1giTTAxMyIM", "note": "Chapters verified; opening transcript captured"},
+      {"title": "How To Use Propstream Tutorial Beginner To Expert (Wholesaling Real Estate 2025)", "channel": "Jacob Blank", "length": "11:42", "views": "~18K", "url": "https://www.youtube.com/watch?v=q2lL_SAJOSk"},
+      {"title": "#1 Propstream Tutorial for Wholesaling Real Estate in 2026!", "channel": "Jacob Blank", "length": "11:48", "url": "https://www.youtube.com/watch?v=ABgXZTUI65Y"},
+      {"title": "The ULTIMATE PropStream Tutorial for Beginner Wholesalers (A-Z Guide)", "channel": "Biz Matthew", "length": "11:01", "url": "https://www.youtube.com/watch?v=82hnTjqoi-Q"},
+      {"title": "How to Find Wholesale Deals Using PropStream (Beginner Step-by-Step)", "channel": "Biz Matthew", "url": "https://www.youtube.com/watch?v=_QGTDdwN8QA"},
+      {"title": "Best PropStream Tutorial - Find Motivated Sellers Fast", "channel": "Kash-Wayne Campbell", "length": "10:25", "url": "https://www.youtube.com/watch?v=Gp3oChsrU30"},
+      {"title": "How to Find Motivated Sellers With PropStream (List Building Tutorial)", "channel": "REtipster", "url": "https://www.youtube.com/watch?v=bVoklKGAt0c"},
+      {"title": "Propstream Complete Start to Finish Tutorial", "channel": "Flip With Rick", "url": "https://www.youtube.com/watch?v=7KLjxDo8ZWw"},
+      {"title": "How to Pull a Wholesaling List in PropStream (Step by Step)", "channel": "Michael Cobb", "url": "https://www.youtube.com/watch?v=AkmG-y8rNI4"},
+      {"title": "How To Use Propstream for Land Wholesaling (Step-by-Step)", "channel": "Wiener Bros", "url": "https://www.youtube.com/watch?v=lccQ3uMWQUI"},
+      {"title": "How to Use Propstream To Get More Listings (For Real Estate Agents)", "channel": "Unplugged Agent", "url": "https://www.youtube.com/watch?v=GKnKtC1r9Ts"},
+      {"title": "Propstream Tutorial | How to Virtually Wholesale Real Estate Step-by-Step", "channel": "Legacy Investing Show", "length": "20:48", "url": "https://www.youtube.com/watch?v=OkUa9bdiGw4"},
+      {"title": "The Best Propstream Tutorial! Newbie to Pro Immediately", "channel": "David Pere", "length": "24:22", "url": "https://www.youtube.com/watch?v=_NDFWytAqaw"},
+      {"title": "How to Get Motivated Sellers Lists (BEST PROPSTREAM TUTORIAL 2022)", "channel": "Sharon Tseung", "url": "https://www.youtube.com/watch?v=2tpmLrwTCFw"},
+      {"title": "How To Wholesale Real Estate Step By Step Using Propstream In 2026", "channel": "David Gamble", "url": "https://www.youtube.com/watch?v=Gjd-0pVwngs"},
+      {"title": "Finding Deals Fast | PropStream's 20 Untapped Methods", "channel": "Ask Flip Man", "url": "https://www.youtube.com/watch?v=AiJ7u3WL0uY"},
+      {"title": "Quick PropStream Tutorial | Getting Started in 2025", "channel": "PropStream (official)", "length": "8:19", "url": "https://www.youtube.com/watch?v=DKldzA3HA2A"},
+      {"title": "Your Ultimate Guide to Getting Started with PropStream", "channel": "PropStream (official)", "url": "https://www.youtube.com/watch?v=mocTpaOqBrg"},
+      {"title": "How to Find Buyers for Your Real Estate Deal With PropStream", "channel": "PropStream (official)", "url": "https://www.youtube.com/watch?v=JhZolKrUJKE"}
+    ],
+    "third_party_written": [
+      {"title": "PropStream Review 2026: Is It Worth It?", "url": "https://www.realestateskills.com/blog/propstream", "date": "2026-10-15", "note": "6-step workflow + freshness caveats"},
+      {"title": "Propstream tutorial: How to use Propstream?", "url": "https://www.maximumpcguides.com/propstream-tutorial/", "note": "3 concrete how-tos from a 300-deal investor"},
+      {"title": "How to Use Propstream to Filter for Real Profit", "url": "https://goliathdata.com/how-to-use-propstream-to-filter-for-real-profit", "note": "Work-backward-from-profit filtering method"},
+      {"title": "PropStream Pricing and Plans Explained (2026)", "url": "https://dealrun.ai/blog/propstream-review", "note": "Acquisition vs disposition gap; list stacking"},
+      {"title": "Real Estate Investing Mastery - Episode 1034 (PropStream tutorial)", "url": "https://www.realestateinvestingmastery.com/1034-the-best-data-software-for-real-estate-investors-propstream-tutorial/", "note": "Podcast tutorial"},
+      {"title": "Supercharge Your Real Estate Wholesaling with PropStream", "url": "https://ceo929.com/blog/b/supercharge-your-real-estate-wholesaling-with-propstream", "note": "Wholesaling how-to"},
+      {"title": "PropStream Review: Honest Pricing, Features & Verdict", "url": "https://www.flipproperties.com/propstream-review", "note": "Pricing tiers + pros/cons"},
+      {"title": "How Much PropStream Costs in 2026, Plan by Plan", "url": "https://www.buyboxcartel.com/compare/propstream-pricing", "note": "Full cost math + add-ons"},
+      {"title": "PropStream Review (2026): $99-$699 Plans and Who It Suits", "url": "https://propertydatacheck.com/propstream-review", "note": "Best-fit guidance"},
+      {"title": "PropStream Review 2026: Pricing, Features, Alternatives", "url": "https://realestatemasterypro.com/propstream-review/", "note": "Beginner advice"},
+      {"title": "PropStream Review 2026 (AI and Realtors)", "url": "https://aiandrealtors.com/review-propstream", "note": "Agent-focused how-tos"},
+      {"title": "PropStream Review (2026): Worth It? An Investor's Take", "url": "https://www.remaildirect.com/tools/propstream-review", "note": "Hands-on verdict + walkthrough"},
+      {"title": "PropStream Review: Worth the Cost?", "url": "https://sparkrental.com/propstream-review-are-the-real-estate-investing-tools-worth-the-cost/", "note": "Feature review"},
+      {"title": "PropStream Review (2026)", "url": "https://www.dealmako.com/blog/propstream-review", "note": "Gap framing (no SMS/AI/CRM)"},
+      {"title": "PropStream review (Off Market Tools)", "url": "https://offmarkettools.com/reviews/propstream/", "note": "Notes little third-party review base"}
+    ],
+    "community": [
+      {"title": "Propstream - is it worth it? (BiggerPockets forum)", "url": "https://www.biggerpockets.com/forums/80/topics/781932-propstream-is-it-worth-it", "retrieved": "full text"},
+      {"title": "Prop stream reviews (BiggerPockets)", "url": "https://www.biggerpockets.com/forums/93/topics/844749-prop-stream-reviews", "retrieved": "full text"},
+      {"title": "is Propstream a good place to skip trace? (BiggerPockets)", "url": "https://www.biggerpockets.com/forums/93/topics/821367-is-propstream-a-good-place-to-skip-trace", "retrieved": "full text"},
+      {"title": "Is Prop stream or Batch leads better for wholesaling? (BiggerPockets)", "url": "https://www.biggerpockets.com/forums/93/topics/939953-is-prop-stream-or-batch-leads-better-for-wholesaling", "retrieved": "full text"},
+      {"title": "Propstream or Property Radar? (BiggerPockets)", "url": "https://www.biggerpockets.com/forums/80/topics/901039-propstream-or-property-radar", "retrieved": "partial"},
+      {"title": "Propstream, is it worth it? (Reddit r/RealEstateTechnology)", "url": "https://www.reddit.com/r/RealEstateTechnology/comments/140v4bh/propstream_is_it_worth_it/", "retrieved": "OP only (comments blocked)"},
+      {"title": "Is PropStream worth it? (Reddit r/Wholesaling)", "url": "https://www.reddit.com/r/Wholesaling/comments/1ojckog/is_propstream_worth_it/", "retrieved": "URL only"},
+      {"title": "Is PropStream worth it? (Reddit r/realestateinvesting)", "url": "https://www.reddit.com/r/realestateinvesting/comments/1ojcnxa/is_propstream_worth_it/", "retrieved": "URL only"},
+      {"title": "PropStream vs Reonomy (Reddit r/realestateinvesting)", "url": "https://www.reddit.com/r/realestateinvesting/comments/zzfolt/propstream_vs_reonomy/", "retrieved": "URL only"},
+      {"title": "BatchLeads vs PropStream vs Privy (Reddit r/WholesaleRealestate)", "url": "https://www.reddit.com/r/WholesaleRealestate/comments/w29vac/batchleads_vs_propstream_vs_privy_anyone_have/", "retrieved": "URL only"},
+      {"title": "PropStream (Reddit r/smallbusiness)", "url": "https://www.reddit.com/r/smallbusiness/comments/1mfxudm/propstream/", "retrieved": "URL only"},
+      {"title": "A quick perspective for anyone still relying [on PropStream] (Reddit r/Wholesaling)", "url": "https://www.reddit.com/r/Wholesaling/comments/1lxfavw/a_quick_perspective_for_anyone_still_relying/", "retrieved": "URL only"}
+    ],
+    "reviews_and_aggregators": [
+      {"title": "Trustpilot - PropStream aggregate reviews", "url": "https://www.trustpilot.com/review/propstream.com", "note": "Cited 4.6 stars / 459 reviews (Dec 2026)"},
+      {"title": "BBB complaints - PropStream", "url": "https://www.bbb.org/us/ca/lake-forest/profile/real-estate/propstream-1126-1000081302/complaints", "note": "Complaints page"}
+    ]
+  }
 }

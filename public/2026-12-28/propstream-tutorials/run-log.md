@@ -1,38 +1,37 @@
 # Run Log — PropStream Tutorials Research
 
-Date: 2026-12-28
-Session: propstream-tutorials
-Agent profile: researcher
+**Date:** 2026-12-28 · **Profile:** researcher · **Model:** deepseek/deepseek-v4.1-flash
 
-## Steps
-1. todo list initialized (4 items).
-2. Attempted DuckDuckGo HTML in browser -> minimal DOM (bot-blocked).
-3. curl lite.duckduckgo.com -> duck captcha challenge.
-4. browser Bing search "propstream tutorial how to use" -> loaded; extracted seed URLs
-   (propstream.com, realestateskills.com/blog/propstream, theacademy.propstream.com/learn, reddit, bbb).
-5. Bing subsequent queries -> stale cached DOM; unusable. Pivoted.
-6. curl Mojeek -> empty; curl Brave -> blocked; curl SearXNG instances -> captcha/429. Pivoted.
-7. browser Google -> /sorry CAPTCHA. Pivoted.
-8. browser PropStream site:
-   - /news (blog + full nav) -> mapped Resource Library URLs.
-   - /propstream-academy -> course names + links.
-   - /7-day-free-trial-getting-started -> full 9-step guide text captured.
-   - /resource-videos -> ~50 video titles captured.
-9. browser YouTube:
-   - /c/PropStream/videos -> channel stats (510 vids, 22.5K subs), official tutorial titles.
-   - /c/PropStream/videos Popular tab -> top official videos.
-   - search "propstream tutorial how to use" -> 14 third-party tutorials w/ views+channels+URLs.
-   - targeted search -> flagship video mocTpaOqBrg + 11 chapters captured.
-10. Extracted academy course URLs/IDs via console.
-11. Created output structure outputs/2026-12-28/propstream-tutorials/.
-12. Wrote summary.md, notes.md, sources.json, decisions.md, run-log.md.
-13. Deliverable summary prepared for Discord reply.
+## Timeline / actions
 
-## Tooling notes / friction
-- Browser session cached Bing DOM across navigations (queries didn't refresh) — avoid relying on
-  Bing-in-browser for multi-query work here.
-- Docebo academy (/learn) is a JS SPA; page snapshot returned empty — course data obtained from
-  the marketing page instead.
+1. **Setup** — created `outputs/2026-12-28/propstream-tutorials/` with `artifacts/{charts,csv,images,exports}`.
+2. **Search reconnaissance** — curl to DuckDuckGo (html + lite) returned empty; Bing/Google via browser worked. Discovered Bing normalizes propstream queries to the same evergreen set and wraps results in base64 `ck/a` links.
+3. **Mapped PropStream's site** — 404 on `/resources/` and `/academy/`; extracted all nav hrefs via `browser_console` to get real URLs (Academy, Resource Library → Video Library, Getting Started, Webinars, Help, FAQ, Glossary, Lead-List-Definitions).
+4. **Academy page** — captured the full public course catalog (~35 courses) and the course-platform URL (`theacademy.propstream.com/learn`).
+5. **YouTube** — captured tutorial video titles/channels/lengths/views for ~20 videos via the search page + extraction scripts; verified with oEmbed.
+6. **Delegated 3 parallel subagents**:
+   - *Official resources* — SUCCESS. Retrieved and cataloged Academy, help video library (~55 videos), the 9-step onboarding sequence, webinars schedule, FAQ/glossary/lead-list definitions. Wrote `/opt/data/propstream-official-training-resources.md` (223 lines). Copied into `artifacts/exports/`.
+   - *Third-party guides/community* — SUCCESS. Retrieved ~15 third-party pages + 4 BiggerPockets threads in full; documented pricing, gotchas, reviewer verdicts. Reddit bodies blocked.
+   - *YouTube transcripts* — FAILED (max_iterations). YouTube bot-blocked every transcript route; only metadata + the official 28-min video's chapter list were recovered. No fabrication.
+7. **Synthesis** — assembled `summary.md` (main report), `notes.md`, `sources.json`, `decisions.md`, `run-log.md`.
 
-## Outcome
-Comprehensive, source-cited guide to PropStream tutorials produced (see summary.md).
+## Tool/access issues encountered
+- `hermes` not on PATH → `/opt/hermes/bin/hermes` (unrelated to this task).
+- DuckDuckGo curl empty; Bing query normalization; Bing base64 result links (decoded).
+- YouTube transcript extraction blocked at every layer (yt-dlp, transcript API, 15 proxies, InnerTube). Partial workaround: home-then-watch page in browser surfaces a "Show transcript" panel.
+- Reddit fully blocked.
+- Docebo Academy SPA not scrapable.
+- propstream.com JS-heavy → `r.jina.ai` used.
+
+## Outputs produced
+- `summary.md` (22 KB)
+- `notes.md`
+- `sources.json` (structured, tiered)
+- `decisions.md`
+- `run-log.md`
+- `artifacts/exports/propstream-official-training-resources.md` (26 KB, from subagent)
+
+## Confidence assessment
+- **High:** official resources list, YouTube tutorial inventory, pricing figures (cross-confirmed across ≥4 sources), community gotchas (BP threads retrieved in full).
+- **Medium:** exact course lesson contents (unverifiable), skip-trace hit-rate figures (anecdotal).
+- **Flagged gaps:** YouTube transcripts, Reddit comment bodies, PropStream's own pricing page, onboarding Steps 1 & 8 bodies.
