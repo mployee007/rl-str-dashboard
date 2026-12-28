@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PropStream Cheat Sheet</title>
+<style>
+  @page { size: A4 portrait; margin: 10mm 9mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans", Helvetica, Arial, sans-serif; color: #16202b; margin: 0; font-size: 7.9pt; line-height: 1.26; }
+  .head { display: flex; align-items: center; justify-content: space-between; border-bottom: 2.5pt solid #0b5; padding-bottom: 3pt; margin-bottom: 5pt; }
+  .head h1 { margin: 0; font-size: 17pt; letter-spacing: -.3pt; }
+  .head h1 span { color: #0b5; }
+  .head .tag { text-align: right; font-size: 7.1pt; color: #5a6672; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5pt; }
+  .col { display: flex; flex-direction: column; gap: 5pt; }
+  .card { border: .7pt solid #cdd6df; border-radius: 4pt; padding: 4pt 5pt; break-inside: avoid; }
+  .card.full { grid-column: 1 / -1; }
+  h2 { margin: 0 0 2pt; font-size: 8.2pt; text-transform: uppercase; letter-spacing: .3pt; color: #0b5; border-bottom: .7pt solid #e2e8ee; padding-bottom: 1.5pt; }
+  ol, ul { margin: 0; padding-left: 11pt; }
+  li { margin: 0 0 1.1pt; }
+  .steps li { font-weight: 600; }
+  .steps li span { font-weight: 400; color: #45525f; }
+  code { background: #eef4f8; color: #084; padding: 0 2pt; border-radius: 2pt; font-size: 7.7pt; }
+  .kv { width: 100%; border-collapse: collapse; }
+  .kv td { padding: 1.2pt 0; vertical-align: top; border-bottom: .4pt dotted #dfe6ec; }
+  .kv td:last-child { text-align: right; white-space: nowrap; color: #084; font-weight: 600; }
+  .pill { display: inline-block; background: #0b5; color: #fff; font-size: 6.6pt; font-weight: 700; padding: .5pt 3.5pt; border-radius: 6pt; letter-spacing: .2pt; }
+  .pill.warn { background: #d97706; }
+  .pill.grey { background: #64748b; }
+  .flow { display: flex; align-items: stretch; gap: 3pt; margin-top: 1pt; }
+  .flow .n { flex: 1; border: .7pt solid #0b5; border-radius: 4pt; padding: 3pt 2pt; text-align: center; }
+  .flow .n b { display: block; font-size: 7.6pt; color: #084; }
+  .flow .n i { font-style: normal; font-size: 6.8pt; color: #5a6672; }
+  .flow .arw { align-self: center; color: #0b5; font-weight: 700; }
+  .mini { font-size: 7pt; color: #5a6672; }
+  a { color: #0a7d3b; text-decoration: none; }
+  .foot { grid-column: 1 / -1; display: flex; justify-content: space-between; font-size: 6.8pt; color: #7a8794; border-top: .7pt solid #e2e8ee; padding-top: 3pt; margin-top: 1pt; }
+</style>
+</head>
+<body>
+
+  <div class="head">
+    <h1>Prop<span>Stream</span> — 1-Page Cheat Sheet</h1>
+    <div class="tag">
+      Real-estate data &amp; lead-gen · 160M+ US properties · 165+ filters<br>
+      Founded 2006 · Owned by Stewart Info. Services since 2021<br>
+      <b>You find the owners — you still make the calls.</b>
+    </div>
+  </div>
+
+  <!-- CORE WORKFLOW (full width) -->
+  <div class="card full">
+    <h2>The Core Workflow — repeat this loop for every deal</h2>
+    <div class="flow">
+      <div class="n"><b>1 · SEARCH</b><i>filters / APN / AI Search</i></div>
+      <div class="arw">&rarr;</div>
+      <div class="n"><b>2 · SAVE LIST</b><i>to "My Properties"</i></div>
+      <div class="arw">&rarr;</div>
+      <div class="n"><b>3 · REVIEW</b><i>star favorites</i></div>
+      <div class="arw">&rarr;</div>
+      <div class="n"><b>4 · COMP</b><i>value the property</i></div>
+      <div class="arw">&rarr;</div>
+      <div class="n"><b>5 · SKIP TRACE</b><i>get phone / email</i></div>
+      <div class="arw">&rarr;</div>
+      <div class="n"><b>6 · OUTREACH</b><i>call · mail · email</i></div>
+    </div>
+    <div class="mini" style="margin-top:3pt">List-building happens on desktop. Marketing campaigns are launched inside PropStream Connect (dialer, direct mail) or exported to your own CRM.</div>
+  </div>
+
+  <div class="grid">
+    <!-- COLUMN 1 -->
+    <div class="col">
+      <div class="card">
+        <h2>Getting Started — 9 Steps</h2>
+        <ol class="steps">
+          <li>Browse resources <span>— guide, videos, glossary</span></li>
+          <li>Join live onboarding <span>+ a daily webinar</span></li>
+          <li>Search properties <span>— filters, APN, AI Search</span></li>
+          <li>Review list <span>— "My Properties" → Action → Add to Favorites</span></li>
+          <li>Skip trace owners <span>— Connect</span></li>
+          <li>Call leads <span>— Click-to-Dial / Dialer / BatchDialer</span></li>
+          <li>Send direct mail <span>— postcards &amp; letters</span></li>
+          <li>Mobile app <span>— Drive for Dollars</span></li>
+          <li>Activate subscription <span>— Settings, or (877) 204-9040</span></li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h2>Plans &amp; Cost</h2>
+        <table class="kv">
+          <tr><td>Essentials</td><td>$99/mo</td></tr>
+          <tr><td>Pro</td><td>$199/mo</td></tr>
+          <tr><td>Elite</td><td>$699/mo</td></tr>
+          <tr><td>Annual (Ess/Pro/Elite)</td><td>$81 / $165 / $583</td></tr>
+          <tr><td>Free trial</td><td>7 days · 50 leads</td></tr>
+          <tr><td>Skip tracing (Connect)</td><td>Free Pro/Elite · $30 Essentials</td></tr>
+          <tr><td>Buyer-finding tool</td><td>+$70/mo</td></tr>
+          <tr><td>Direct mail from</td><td>57&cent; each</td></tr>
+          <tr><td>Dialer limit</td><td>150 calls/day</td></tr>
+        </table>
+        <div class="mini" style="margin-top:3pt">Pricing per Real Estate Skills review, verified Oct 2026.</div>
+      </div>
+    </div>
+
+    <!-- COLUMN 2 -->
+    <div class="col">
+      <div class="card">
+        <h2>Where to Learn (all free)</h2>
+        <ul>
+          <li><b>Flagship video</b> (50 min, chaptered) — the best single tutorial</li>
+          <li><b>Getting Started guide</b> — 9-step trial checklist</li>
+          <li><b>Video Library</b> — ~50 short task how-tos</li>
+          <li><b>Academy</b> — 40+ structured courses + replays</li>
+          <li><b>YouTube channel</b> — 510 videos</li>
+          <li><b>Daily live webinars</b> Mon–Fri</li>
+        </ul>
+        <div class="mini" style="margin-top:3pt">
+          Mon: web-app intro · Wed: marketing &amp; skip tracing · Thu: comps like a pro
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Watch List</h2>
+        <table class="kv">
+          <tr><td>Austin Rutherford</td><td>9 min · 81K</td></tr>
+          <tr><td>Jacob Blank</td><td>12 min · 18K</td></tr>
+          <tr><td>Official "Getting Started"</td><td>8 min</td></tr>
+          <tr><td>Legacy Investing Show</td><td>6.7K</td></tr>
+          <tr><td>Unplugged Agent (agents)</td><td>4.6K</td></tr>
+        </table>
+        <div class="mini" style="margin-top:3pt"><span class="pill warn">OLD</span> Pre-2024 videos predate Connect / changed skip-trace flow.</div>
+      </div>
+
+      <div class="card">
+        <h2>Gotchas</h2>
+        <ul>
+          <li>Finds owners — not deals. You do outreach.</li>
+          <li>Mobile app <b>can't build</b> marketing lists.</li>
+          <li>Buyer-finding is a <b>separate add-on</b>.</li>
+          <li>Cancelling = phone call to support.</li>
+          <li>Ghost-written "tutorial" blogs are often affiliate.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- COLUMN 3 -->
+    <div class="col">
+      <div class="card">
+        <h2>Search Cheat</h2>
+        <ul>
+          <li><b>State Search</b> — whole-state scan</li>
+          <li><b>By APN</b> — target a parcel</li>
+          <li><b>AI Search</b> — plain language (text or voice)</li>
+          <li><b>Heat Map</b> — analyze a market</li>
+          <li><b>Save Search</b> → email alerts</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Motivated-Seller Filters</h2>
+        <ul>
+          <li>Pre-foreclosure / <b>Foreclosure Factor</b></li>
+          <li>Tax delinquent</li>
+          <li>Vacant / absentee owner</li>
+          <li>Cash buyer / investor owner</li>
+          <li>Equity &amp; mortgage balance</li>
+          <li>Pre-probate / probate</li>
+          <li>Expired listings</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Key Tools</h2>
+        <ul>
+          <li><b>Comps</b> + Instant Comparables</li>
+          <li><b>Intelligence</b> AI assistant &amp; summary</li>
+          <li><b>Calculators</b> — Rehab, ADU</li>
+          <li><b>Connect</b> — skip trace, dialer, mail</li>
+          <li><b>Lead Automator</b> — automate lists</li>
+          <li><b>BatchDialer</b> — scale calls</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Comps — Rule of Thumb</h2>
+        <ul>
+          <li>Sold within <b>~6 months</b></li>
+          <li>Same beds, baths &amp; similar sq ft</li>
+          <li>Same subdivision — don't cross major roads</li>
+          <li>Use <b>AI Summary</b> to sanity-check ARV</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Pro Tips</h2>
+        <ul>
+          <li>Test the 50 free trial leads before paying.</li>
+          <li>Stack lists (Lists Within Lists) to sharpen targeting.</li>
+          <li>Export anytime from "My Properties" to your CRM.</li>
+          <li>Build lists on desktop, work leads on mobile.</li>
+          <li>Re-run saved searches weekly — data updates on a lag.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>Sources: propstream.com (Getting Started · Video Library · Academy) · youtube.com/c/PropStream · realestateskills.com/blog/propstream · Compiled 2026-12-28</span>
+    <span>Verify pricing on propstream.com/pricing</span>
+  </div>
+
+</body>
+</html>
