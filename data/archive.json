@@ -1,8 +1,37 @@
 {
-  "generated_at": "2026-12-29T12:00:00.201332+00:00",
+  "generated_at": "2026-12-29T12:16:00.391837+00:00",
   "source_root": "/opt/data/outputs",
-  "session_count": 161,
+  "session_count": 162,
   "sessions": [
+    {
+      "id": "2026-12-29/twitter-daily",
+      "date": "2026-12-29",
+      "title": "twitter-daily",
+      "summary": "",
+      "updated_at": "2026-12-29T12:01:26.430913",
+      "file_count": 1,
+      "export_count": 0,
+      "csv_count": 0,
+      "image_count": 0,
+      "path": "/opt/data/outputs/2026-12-29/twitter-daily",
+      "status": "completed",
+      "standard_previews": {},
+      "files": {
+        "export": [],
+        "csv": [],
+        "image": [],
+        "other": [
+          {
+            "name": "posts-2026-12-29.md",
+            "rel_path": "posts-2026-12-29.md",
+            "size": 2121,
+            "updated_at": "2026-12-29T12:01:26.430913",
+            "previewable": true,
+            "public_href": "public/2026-12-29/twitter-daily/posts-2026-12-29.md"
+          }
+        ]
+      }
+    },
     {
       "id": "2026-12-28/propstream-tutorials",
       "date": "2026-12-28",
