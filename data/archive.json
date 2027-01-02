@@ -1,8 +1,37 @@
 {
-  "generated_at": "2027-01-02T11:59:31.796545+00:00",
+  "generated_at": "2027-01-02T12:15:31.886761+00:00",
   "source_root": "/opt/data/outputs",
-  "session_count": 165,
+  "session_count": 166,
   "sessions": [
+    {
+      "id": "2027-01-02/twitter-daily",
+      "date": "2027-01-02",
+      "title": "twitter-daily",
+      "summary": "",
+      "updated_at": "2027-01-02T12:01:06.052364",
+      "file_count": 1,
+      "export_count": 0,
+      "csv_count": 0,
+      "image_count": 0,
+      "path": "/opt/data/outputs/2027-01-02/twitter-daily",
+      "status": "completed",
+      "standard_previews": {},
+      "files": {
+        "export": [],
+        "csv": [],
+        "image": [],
+        "other": [
+          {
+            "name": "posts-2027-01-02.md",
+            "rel_path": "posts-2027-01-02.md",
+            "size": 3322,
+            "updated_at": "2027-01-02T12:01:06.052364",
+            "previewable": true,
+            "public_href": "public/2027-01-02/twitter-daily/posts-2027-01-02.md"
+          }
+        ]
+      }
+    },
     {
       "id": "2027-01-01/twitter-daily",
       "date": "2027-01-01",
